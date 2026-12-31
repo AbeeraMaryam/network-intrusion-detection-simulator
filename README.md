@@ -1,4 +1,5 @@
 # Network Intrusion Detection Simulator
+![Dashboard](Dashboard.png)
 
 This project simulates how an intrusion detection system tracks network activity. Users record login and file access events through a graphical dashboard. After 5 failed attempts, the IP address is automatically blacklisted and a security alert is created.
 
